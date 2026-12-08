@@ -1,0 +1,9 @@
+{
+ "guac_edges_all_types": 1871,
+ "guac_edges_npm_pypi": 147,
+ "parser_edges": 147,
+ "in_both": 147,
+ "only_guac": 0,
+ "only_parser": 0,
+ "only_guac_examples": []
+}

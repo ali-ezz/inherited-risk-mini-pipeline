@@ -1,0 +1,117 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "serialNumber": "urn:uuid:ae38c173-5265-4111-b299-ed18f4f090c8",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-08T02:46:20+02:00",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "f8ab9528c629dc7e",
+   "type": "file",
+   "name": "scratch/npm__dayjs"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:npm/dayjs@1.11.23?package-id=7eef57cdb60ba1e7",
+   "type": "library",
+   "name": "dayjs",
+   "version": "1.11.23",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:dayjs:dayjs:1.11.23:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/dayjs@1.11.23",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/probe@1.0.0?package-id=29b6a5db07c7a9f5",
+   "type": "library",
+   "name": "probe",
+   "version": "1.0.0",
+   "cpe": "cpe:2.3:a:probe:probe:1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/probe@1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fd71c2238fc07657",
+   "type": "file",
+   "name": "/package-lock.json",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f4a7c88f639552b784f9a0d0630bd29256a1ad17"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c47c002f2eaf378e09a0d712c4bbce88a071115a3cb9378b5b2ce57670ddfb99"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:npm/probe@1.0.0?package-id=29b6a5db07c7a9f5",
+   "dependsOn": [
+    "pkg:npm/dayjs@1.11.23?package-id=7eef57cdb60ba1e7"
+   ]
+  }
+ ]
+}

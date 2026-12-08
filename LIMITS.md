@@ -1,0 +1,15 @@
+# Limits (please read before using any number)
+
+- **Tiny, non-random sample.** n = 10 projects (5 + 5) drawn from a hand-written list of 20 popular packages per ecosystem. Nothing here describes npm or PyPI as a whole. With n = 5 per ecosystem, differences between ecosystems among the projects themselves are anecdotes.
+- **Popular, well-run projects.** The frame is widely used libraries, so results lean towards well-resourced projects. Criticality Score was not used (no time to validate it; it also measures importance, not health).
+- **Latest releases only.** Every project is pinned to its newest release on 2026-12-08. Newest versions rarely have known advisories, so "0 vulnerable packages" says little about older versions people still run.
+- **OSV zero means "none known in OSV on that day"**, not "safe". Only vulnerabilities already public in OSV are used; nothing new was looked for.
+- **Scorecard scores measure repository practices, not code quality or exploitability**, and a score is not a judgement of the people maintaining a project. Many small volunteer libraries cannot reasonably do fuzzing, CII badges or signed releases. "Inherited risk" here means "a dependency has a lower practices score", not "this project is exploitable".
+- **Mixed Scorecard ages.** The 10 projects and 17 dependency repos were scored by the Scorecard CLI v5.7.0 on 2026-12-08. The other 70 dependency repos come from the public API, whose stored results come from different Scorecard versions (v4.13.1 to v5.7.0) and earlier dates. Scores were not recomputed.
+- **Thresholds are arbitrary.** "Well-scored" = 6 or more, "low-scoring" dependency = under 4, "gap" in a check = score under 5. The report shows the distribution and other cut-offs. `-1` (inconclusive) is excluded from check counts, never treated as 0.
+- **Runtime dependencies of the published package only**, resolved fresh (npm lockfile resolution; pip install into a clean venv). Dev dependencies are excluded, unlike the Scorecard `Vulnerabilities` check, which looks at the repo (including dev lockfiles). The two answer different questions.
+- **Package to repo mapping** uses registry metadata (GitHub URLs only). 1 of 98 dependency rows had no GitHub repo (a package at depth 3 or more); non-GitHub hosts are out of scope. Shared repos are counted at repo level, so several packages from one repo count once.
+- **Depth** is the shortest path from the project in Syft's graph. For PyPI, Syft's graph comes from installed-package metadata and may miss optional or extras edges.
+- **Missing-data bounds are trivial here** because every dependency at depth 1 and 2 got a score (so best case equals worst case). That would not hold on a larger sample; the status model is there for that.
+- **Not done:** more ecosystems, Criticality Score strata, per-maintainer clustering of missing data, reproducing a number from the prior papers, Scorecard/OSV ingest into GUAC, charts. No statistical tests: with this n they would mislead.
+- **Reproducibility:** results change daily (new releases, rescored repos). `data/raw/` is the record of this run.

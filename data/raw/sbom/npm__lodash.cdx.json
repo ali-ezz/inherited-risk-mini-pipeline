@@ -1,0 +1,117 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "serialNumber": "urn:uuid:15641044-9019-430f-9a4f-38cf73f3159d",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-08T02:46:23+02:00",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "cbf998457a4ef188",
+   "type": "file",
+   "name": "scratch/npm__lodash"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:npm/lodash@4.18.1?package-id=b23d25a6d25f3dcf",
+   "type": "library",
+   "name": "lodash",
+   "version": "4.18.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:lodash:lodash:4.18.1:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/lodash@4.18.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/probe@1.0.0?package-id=380b6b98febf58a1",
+   "type": "library",
+   "name": "probe",
+   "version": "1.0.0",
+   "cpe": "cpe:2.3:a:probe:probe:1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/probe@1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fd71c2238fc07657",
+   "type": "file",
+   "name": "/package-lock.json",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1e4e396862033684d18931544bb6d69b85290d86"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5b525862a64aa86d0d754b031c026b833003b54ed9b82c2f8a77c21c4f5aed62"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:npm/probe@1.0.0?package-id=380b6b98febf58a1",
+   "dependsOn": [
+    "pkg:npm/lodash@4.18.1?package-id=b23d25a6d25f3dcf"
+   ]
+  }
+ ]
+}

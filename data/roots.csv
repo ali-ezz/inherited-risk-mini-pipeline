@@ -1,0 +1,11 @@
+ecosystem,name,version,repo,status,score,osv_advisories,Binary-Artifacts,Branch-Protection,CI-Tests,CII-Best-Practices,Code-Review,Contributors,Dangerous-Workflow,Dependency-Update-Tool,Fuzzing,License,Maintained,Packaging,Pinned-Dependencies,SAST,Security-Policy,Signed-Releases,Token-Permissions,Vulnerabilities
+npm,axios,1.22.0,axios/axios,scored,6.8,0,10,5,0,0,7,10,10,10,0,10,10,10,6,0,10,-1,9,0
+npm,dayjs,1.11.23,iamkun/dayjs,scored,4.2,0,10,3,9,10,4,10,10,0,0,10,4,10,0,0,0,-1,0,0
+npm,koa,3.3.0,koajs/koa,scored,7.6,0,10,4,10,0,9,10,10,10,0,10,10,-1,8,0,10,-1,9,6
+npm,lodash,4.18.1,lodash/lodash,scored,6.1,0,10,3,5,0,7,10,10,10,10,9,3,-1,4,8,10,-1,0,0
+npm,rimraf,6.1.4,isaacs/rimraf,scored,4.1,0,10,0,0,0,0,10,10,0,0,10,4,-1,0,0,10,-1,10,0
+pypi,celery,5.7.0,celery/celery,scored,6.6,0,10,3,10,5,10,10,10,10,0,9,10,-1,0,10,10,-1,0,0
+pypi,flask,3.1.3,pallets/flask,scored,6.9,0,10,3,10,0,0,10,10,10,10,10,10,10,8,0,9,6,10,0
+pypi,httpx,0.29.0,encode/httpx,scored,5.8,0,10,8,2,0,9,10,10,10,10,10,6,-1,0,0,0,-1,0,1
+pypi,pyyaml,6.0.4,yaml/pyyaml,scored,4.9,0,10,1,2,0,2,10,10,0,10,10,4,-1,0,0,10,-1,0,10
+pypi,rich,15.0.0,Textualize/rich,scored,6.4,0,10,6,10,0,0,10,10,10,10,10,9,-1,2,8,10,-1,0,0

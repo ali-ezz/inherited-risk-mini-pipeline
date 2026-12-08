@@ -1,0 +1,579 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "serialNumber": "urn:uuid:28f3b055-644b-4dd2-acc6-e3dace63711e",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-08T02:46:29+02:00",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "78fbd5fb28ae7186",
+   "type": "file",
+   "name": "scratch/pypi__pyyaml"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:pypi/pyyaml@6.0.4?package-id=6a0b30136e3cd441",
+   "type": "library",
+   "author": "Kirill Simonov <xi@resolvent.net>",
+   "name": "pyyaml",
+   "version": "6.0.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:kirill_simonov_project:python-pyyaml:6.0.4:*:*:*:*:*:*:*",
+   "purl": "pkg:pypi/pyyaml@6.0.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonov_project:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonovproject:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonovproject:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonov_project:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonov:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonov:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonovproject:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-pyyaml:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-pyyaml:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_pyyaml:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_pyyaml:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi_project:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi_project:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xiproject:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xiproject:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:kirill_simonov:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-pyyaml:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_pyyaml:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pyyaml:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pyyaml:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi_project:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi:python-pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi:python_pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xiproject:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pyyaml:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xi:pyyaml:6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/pyyaml-6.0.4.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/pyyaml-6.0.4.dist-info/RECORD"
+    },
+    {
+     "name": "syft:location:2:path",
+     "value": "/pyyaml-6.0.4.dist-info/top_level.txt"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4490eea7e5ac45e2",
+   "type": "file",
+   "name": "/_yaml/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "059550643cf273e833d67730760f2922000c3e5c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d3801eff9a2cc5a8692476b75c165401fe308ba5d7df6811f03e97ea9eb81840"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6ce4cde54c1d82cc",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6b1a5d006e91902e",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ce8edac57dbd120be6526cab956963cb2e8ced80"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760"
+    }
+   ]
+  },
+  {
+   "bom-ref": "da8ab987c0857fb0",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9e0a6b09256508c34e8567282c995080e9c24a66"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5aadf9691a75490bf8307e8688153eb939cd18f073c62020f808efa615f47360"
+    }
+   ]
+  },
+  {
+   "bom-ref": "693656dbeb8fa21a",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "09dff62021bc1a62",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "063627abfff5470317235a97c39a7b61621999e0"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a0965de3274c431abdcd57b11a2e5c185ff9ab401e61b72996d4b7f02878f750"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7c7937c18d6914da",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/licenses/LICENSE",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3b8919c7f020e71fc3e97cfd724f9463bbac1177"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+    }
+   ]
+  },
+  {
+   "bom-ref": "cbde50a88626da98",
+   "type": "file",
+   "name": "/pyyaml-6.0.4.dist-info/top_level.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9e8a73cfb8a2d50dd6446e55a4019eea9f6004bc"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ae98f42153138ac02387fd6f1b709c7fdbf98e9090c00cfa703d48554e597614"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ef3d868397ef1faa",
+   "type": "file",
+   "name": "/yaml/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "4230b5f8c58c316c7b6727b1721518006da593b8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c3033ab8f4197fd044ed55d20afc3f45773c18afbf66d85e1997386a5c911a86"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4e183567a193dca1",
+   "type": "file",
+   "name": "/yaml/_yaml.cpython-313-darwin.so",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e768e2070ecdba0c4b264eef856ac86718a175b8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "05cf87c45bd4de8c4da756377d614e2e98a640c998ecb279725985c8c85770ba"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f4e626bf4d184783",
+   "type": "file",
+   "name": "/yaml/composer.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "903f37f572599211a49eade39ec1345dfae5522a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f936e047cf045258",
+   "type": "file",
+   "name": "/yaml/constructor.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9a15f6d020c2d0f95ff6c715b97455edfd862e5c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "aaad544d91634d2c1b8b7d89642184829994ff429a5ea539b0911fa03d95d4c5"
+    }
+   ]
+  },
+  {
+   "bom-ref": "86d53d42028507f8",
+   "type": "file",
+   "name": "/yaml/cyaml.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2fda912527187aeec8199a9d540c6b93fc7ce5ee"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a3246552bb95099a",
+   "type": "file",
+   "name": "/yaml/dumper.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "7f633e553e24d82f91f77e6414788e83c91f9f72"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea"
+    }
+   ]
+  },
+  {
+   "bom-ref": "38697c82d34da9fa",
+   "type": "file",
+   "name": "/yaml/emitter.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "af30ab1e2c46ca3b19491c7ec2704c045fa4eab9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7fcbb4d21b28a240",
+   "type": "file",
+   "name": "/yaml/error.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0736e2d4acddd01aec18e4d07956fe929ca71ade"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "25885e40ee02535a",
+   "type": "file",
+   "name": "/yaml/events.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b45a3aa7eb8e3428fe18fa5801accb4c42d1137e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "af16ffabe2f50f17",
+   "type": "file",
+   "name": "/yaml/loader.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "6bbac69d213e2ae72b157d1906c5dbcb4f04c068"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5a008431fccfda03",
+   "type": "file",
+   "name": "/yaml/nodes.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1cce0c53a0aa1633ccd99cb925efcb0e6716b27a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "80f28d8fca4a09d87677882bde021820d9cf39a3b11a12405226211919cf13ce"
+    }
+   ]
+  },
+  {
+   "bom-ref": "378e6f07be3f3043",
+   "type": "file",
+   "name": "/yaml/parser.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "49dbff769e7e1ccbfc8c4ed0eff2f00582b01216"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "134eded146e2ff95",
+   "type": "file",
+   "name": "/yaml/reader.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9b10065e9a5ea3b0b117716a7e15fbda23a7787f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc"
+    }
+   ]
+  },
+  {
+   "bom-ref": "2ba503bb42e30fd3",
+   "type": "file",
+   "name": "/yaml/representer.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0d65a410db824952e1083591d5b56955b4cc7f0c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5e884ba93605cfe6",
+   "type": "file",
+   "name": "/yaml/resolver.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0570a7c52cd987f93f077e3d5ea3a9d70f8064a5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6"
+    }
+   ]
+  },
+  {
+   "bom-ref": "21584da7a428dd55",
+   "type": "file",
+   "name": "/yaml/scanner.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "bae8d3fc1cdd891f0215d5ee36df0554cfbfa877"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7a7fa4e2cd1d645e",
+   "type": "file",
+   "name": "/yaml/serializer.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "44971ea411745967d430ed1d4bb164bea8f12602"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d4e5814c386fb41d",
+   "type": "file",
+   "name": "/yaml/tokens.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2f49888d399714a6376d3b9df52cc394263ee6d9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e"
+    }
+   ]
+  }
+ ]
+}

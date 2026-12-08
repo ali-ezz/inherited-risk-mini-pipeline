@@ -1,0 +1,65 @@
+{
+ "seed": 20261208,
+ "projects": [
+  {
+   "ecosystem": "npm",
+   "name": "axios",
+   "version": "1.22.0",
+   "repo": "axios/axios"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "dayjs",
+   "version": "1.11.23",
+   "repo": "iamkun/dayjs"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "koa",
+   "version": "3.3.0",
+   "repo": "koajs/koa"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "lodash",
+   "version": "4.18.1",
+   "repo": "lodash/lodash"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "rimraf",
+   "version": "6.1.4",
+   "repo": "isaacs/rimraf"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "celery",
+   "version": "5.7.0",
+   "repo": "celery/celery"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "flask",
+   "version": "3.1.3",
+   "repo": "pallets/flask"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "httpx",
+   "version": "0.29.0",
+   "repo": "encode/httpx"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "pyyaml",
+   "version": "6.0.4",
+   "repo": "yaml/pyyaml"
+  },
+  {
+   "ecosystem": "pypi",
+   "name": "rich",
+   "version": "15.0.0",
+   "repo": "Textualize/rich"
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "gaps_roots npm": {
+  "Binary-Artifacts": [
+   0,
+   5
+  ],
+  "Branch-Protection": [
+   4,
+   5
+  ],
+  "CI-Tests": [
+   2,
+   5
+  ],
+  "CII-Best-Practices": [
+   4,
+   5
+  ],
+  "Code-Review": [
+   2,
+   5
+  ],
+  "Contributors": [
+   0,
+   5
+  ],
+  "Dangerous-Workflow": [
+   0,
+   5
+  ],
+  "Dependency-Update-Tool": [
+   2,
+   5
+  ],
+  "Fuzzing": [
+   4,
+   5
+  ],
+  "License": [
+   0,
+   5
+  ],
+  "Maintained": [
+   3,
+   5
+  ],
+  "Packaging": [
+   0,
+   2
+  ],
+  "Pinned-Dependencies": [
+   3,
+   5
+  ],
+  "SAST": [
+   4,
+   5
+  ],
+  "Security-Policy": [
+   1,
+   5
+  ],
+  "Token-Permissions": [
+   2,
+   5
+  ],
+  "Vulnerabilities": [
+   4,
+   5
+  ]
+ },
+ "gaps_roots pypi": {
+  "Binary-Artifacts": [
+   0,
+   5
+  ],
+  "Branch-Protection": [
+   3,
+   5
+  ],
+  "CI-Tests": [
+   2,
+   5
+  ],
+  "CII-Best-Practices": [
+   4,
+   5
+  ],
+  "Code-Review": [
+   3,
+   5
+  ],
+  "Contributors": [
+   0,
+   5
+  ],
+  "Dangerous-Workflow": [
+   0,
+   5
+  ],
+  "Dependency-Update-Tool": [
+   1,
+   5
+  ],
+  "Fuzzing": [
+   1,
+   5
+  ],
+  "License": [
+   0,
+   5
+  ],
+  "Maintained": [
+   1,
+   5
+  ],
+  "Packaging": [
+   0,
+   1
+  ],
+  "Pinned-Dependencies": [
+   4,
+   5
+  ],
+  "SAST": [
+   3,
+   5
+  ],
+  "Security-Policy": [
+   1,
+   5
+  ],
+  "Signed-Releases": [
+   0,
+   1
+  ],
+  "Token-Permissions": [
+   4,
+   5
+  ],
+  "Vulnerabilities": [
+   4,
+   5
+  ]
+ },
+ "gaps_dep repos npm": {
+  "Binary-Artifacts": [
+   0,
+   60
+  ],
+  "Branch-Protection": [
+   47,
+   50
+  ],
+  "CI-Tests": [
+   8,
+   15
+  ],
+  "CII-Best-Practices": [
+   60,
+   60
+  ],
+  "Code-Review": [
+   48,
+   60
+  ],
+  "Contributors": [
+   0,
+   24
+  ],
+  "Dangerous-Workflow": [
+   0,
+   49
+  ],
+  "Dependency-Update-Tool": [
+   9,
+   24
+  ],
+  "Fuzzing": [
+   60,
+   60
+  ],
+  "License": [
+   2,
+   60
+  ],
+  "Maintained": [
+   50,
+   60
+  ],
+  "Packaging": [
+   0,
+   3
+  ],
+  "Pinned-Dependencies": [
+   39,
+   49
+  ],
+  "SAST": [
+   43,
+   60
+  ],
+  "Security-Policy": [
+   15,
+   60
+  ],
+  "Token-Permissions": [
+   23,
+   49
+  ],
+  "Vulnerabilities": [
+   3,
+   24
+  ]
+ },
+ "gaps_dep repos pypi": {
+  "Binary-Artifacts": [
+   0,
+   27
+  ],
+  "Branch-Protection": [
+   13,
+   14
+  ],
+  "CI-Tests": [
+   3,
+   7
+  ],
+  "CII-Best-Practices": [
+   27,
+   27
+  ],
+  "Code-Review": [
+   15,
+   27
+  ],
+  "Contributors": [
+   0,
+   7
+  ],
+  "Dangerous-Workflow": [
+   0,
+   26
+  ],
+  "Dependency-Update-Tool": [
+   2,
+   7
+  ],
+  "Fuzzing": [
+   13,
+   27
+  ],
+  "License": [
+   0,
+   27
+  ],
+  "Maintained": [
+   10,
+   27
+  ],
+  "Packaging": [
+   0,
+   10
+  ],
+  "Pinned-Dependencies": [
+   16,
+   26
+  ],
+  "SAST": [
+   22,
+   27
+  ],
+  "Security-Policy": [
+   13,
+   27
+  ],
+  "Signed-Releases": [
+   4,
+   9
+  ],
+  "Token-Permissions": [
+   18,
+   26
+  ],
+  "Vulnerabilities": [
+   3,
+   7
+  ]
+ },
+ "dep_repo_score_summary": {
+  "n": 87,
+  "median": 4.8,
+  "min": 1.6,
+  "max": 8.7
+ },
+ "status_depth<=1": {
+  "scored": 48
+ },
+ "status_depth<=2": {
+  "scored": 77
+ },
+ "q2": {
+  "koa": {
+   "n": 34,
+   "scored": 34,
+   "unknown": 0,
+   "low": 10,
+   "low_names": [
+    "delegates",
+    "depd",
+    "destroy",
+    "ee-first",
+    "escape-html",
+    "inherits",
+    "keygrip",
+    "setprototypeof",
+    "toidentifier"
+   ],
+   "osv_hits": 0
+  },
+  "axios": {
+   "n": 10,
+   "scored": 10,
+   "unknown": 0,
+   "low": 6,
+   "low_names": [
+    "agent-base",
+    "asynckit",
+    "combined-stream",
+    "debug",
+    "es-set-tostringtag",
+    "https-proxy-agent"
+   ],
+   "osv_hits": 0
+  },
+  "lodash": {
+   "n": 0,
+   "scored": 0,
+   "unknown": 0,
+   "low": 0,
+   "low_names": [],
+   "osv_hits": 0
+  },
+  "dayjs": {
+   "n": 0,
+   "scored": 0,
+   "unknown": 0,
+   "low": 0,
+   "low_names": [],
+   "osv_hits": 0
+  },
+  "rimraf": {
+   "n": 5,
+   "scored": 5,
+   "unknown": 0,
+   "low": 2,
+   "low_names": [
+    "minipass",
+    "package-json-from-dist"
+   ],
+   "osv_hits": 0
+  },
+  "flask": {
+   "n": 6,
+   "scored": 6,
+   "unknown": 0,
+   "low": 0,
+   "low_names": [],
+   "osv_hits": 0
+  },
+  "celery": {
+   "n": 13,
+   "scored": 13,
+   "unknown": 0,
+   "low": 4,
+   "low_names": [
+    "click-didyoumean",
+    "click-plugins",
+    "six",
+    "tzlocal"
+   ],
+   "osv_hits": 0
+  },
+  "rich": {
+   "n": 3,
+   "scored": 3,
+   "unknown": 0,
+   "low": 1,
+   "low_names": [
+    "mdurl"
+   ],
+   "osv_hits": 0
+  },
+  "httpx": {
+   "n": 6,
+   "scored": 6,
+   "unknown": 0,
+   "low": 0,
+   "low_names": [],
+   "osv_hits": 0
+  },
+  "pyyaml": {
+   "n": 0,
+   "scored": 0,
+   "unknown": 0,
+   "low": 0,
+   "low_names": [],
+   "osv_hits": 0
+  }
+ },
+ "roots_with_osv_hit_any_depth": [],
+ "osv_hits_total_packages": 0,
+ "shared": {
+  "jshttp/mime-types": [
+   "axios",
+   "koa"
+  ],
+  "pallets/click": [
+   "celery",
+   "flask"
+  ],
+  "python/typing_extensions": [
+   "celery",
+   "httpx"
+  ]
+ }
+}

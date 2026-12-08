@@ -1,0 +1,3465 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "serialNumber": "urn:uuid:68a950d1-8995-48fa-8c43-779400927116",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-08T02:46:28+02:00",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "dc1980196d09ea42",
+   "type": "file",
+   "name": "scratch/pypi__httpx"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:pypi/anyio@4.16.0?package-id=2e166820ce21d82e",
+   "type": "library",
+   "author": "Alex Gr\u00f6nholm <alex.gronholm@nextday.fi>",
+   "name": "anyio",
+   "version": "4.16.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:python-anyio:python-anyio:4.16.0:*:*:*:*:*:*:*",
+   "purl": "pkg:pypi/anyio@4.16.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-anyio:python_anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_anyio:python-anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_anyio:python_anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python-anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python_anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:anyio:python-anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:anyio:python_anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-anyio:anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_anyio:anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:anyio:anyio:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/anyio-4.16.0.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/anyio-4.16.0.dist-info/RECORD"
+    },
+    {
+     "name": "syft:location:2:path",
+     "value": "/anyio-4.16.0.dist-info/top_level.txt"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/certifi@2026.11.20?package-id=767312b4221d3fd4",
+   "type": "library",
+   "author": "Kenneth Reitz <me@kennethreitz.com>",
+   "name": "certifi",
+   "version": "2026.11.20",
+   "licenses": [
+    {
+     "license": {
+      "id": "MPL-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:certifi:certifi:2026.11.20:*:*:*:*:python:*:*",
+   "purl": "pkg:pypi/certifi@2026.11.20",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/certifi-2026.11.20.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/certifi-2026.11.20.dist-info/RECORD"
+    },
+    {
+     "name": "syft:location:2:path",
+     "value": "/certifi-2026.11.20.dist-info/top_level.txt"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/h11@0.16.0?package-id=bc7b045edcb8c5c5",
+   "type": "library",
+   "author": "Nathaniel J. Smith <njs@pobox.com>",
+   "name": "h11",
+   "version": "0.16.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:nathaniel_j__smith_project:python-h11:0.16.0:*:*:*:*:*:*:*",
+   "purl": "pkg:pypi/h11@0.16.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smith_project:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smithproject:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smithproject:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smith_project:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smith:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smith:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smithproject:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nathaniel_j__smith:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs_project:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs_project:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njsproject:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njsproject:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-h11:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-h11:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_h11:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_h11:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs_project:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:h11:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:h11:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs:python-h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs:python_h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njsproject:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-h11:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_h11:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:h11:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:njs:h11:0.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/h11-0.16.0.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/h11-0.16.0.dist-info/RECORD"
+    },
+    {
+     "name": "syft:location:2:path",
+     "value": "/h11-0.16.0.dist-info/top_level.txt"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/httpcore@1.0.9?package-id=fba0b070c1562d19",
+   "type": "library",
+   "author": "Tom Christie <tom@tomchristie.com>",
+   "name": "httpcore",
+   "version": "1.0.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:tom_christie_\\<tom_project:python-httpcore:1.0.9:*:*:*:*:*:*:*",
+   "purl": "pkg:pypi/httpcore@1.0.9",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tom_project:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tomproject:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tomproject:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tom_project:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom-christie-\\<tom:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom-christie-\\<tom:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tom:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tom:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tomproject:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-httpcore:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-httpcore:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_httpcore:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_httpcore:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom-christie-\\<tom:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:tom_christie_\\<tom:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:httpcore:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:httpcore:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-httpcore:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_httpcore:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python-httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python_httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:httpcore:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:httpcore:1.0.9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/httpcore-1.0.9.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/httpcore-1.0.9.dist-info/RECORD"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/httpx@0.29.0?package-id=64ec776b4abc0a6c",
+   "type": "library",
+   "author": "Tom Christie <tom@tomchristie.com>",
+   "name": "httpx",
+   "version": "0.29.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:encode:httpx:0.29.0:*:*:*:*:python:*:*",
+   "purl": "pkg:pypi/httpx@0.29.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/httpx-0.29.0.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/httpx-0.29.0.dist-info/RECORD"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/idna@3.21?package-id=230822033346f833",
+   "type": "library",
+   "author": "Kim Davies <kim+pypi@gumleaf.org>",
+   "name": "idna",
+   "version": "3.21",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:kjd:internationalized_domain_names_in_applications:3.21:*:*:*:*:python:*:*",
+   "purl": "pkg:pypi/idna@3.21",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/idna-3.21.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/idna-3.21.dist-info/RECORD"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:pypi/typing-extensions@4.16.0?package-id=5a8a5ea3818faa33",
+   "type": "library",
+   "author": "\"Guido van Rossum, Jukka Lehtosalo, \u0141ukasz Langa, Michael Lee\" <levkivskyi@gmail.com>",
+   "name": "typing-extensions",
+   "version": "4.16.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "PSF-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:python-typing-extensions:python-typing-extensions:4.16.0:*:*:*:*:*:*:*",
+   "purl": "pkg:pypi/typing-extensions@4.16.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "python-installed-package-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "python"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "python-package"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing-extensions:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing_extensions:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing_extensions:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing-extensions:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing-extensions:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing_extensions:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing_extensions:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing-extensions:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing-extensions:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing_extensions:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing_extensions:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing-extensions:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing-extensions:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing_extensions:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing_extensions:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python-typing:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python_typing:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing:python-typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing:python_typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:python:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing:typing-extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:typing:typing_extensions:4.16.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/typing_extensions-4.16.0.dist-info/METADATA"
+    },
+    {
+     "name": "syft:location:1:path",
+     "value": "/typing_extensions-4.16.0.dist-info/RECORD"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7b754d1287f0b372",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4673585d4da7dcc2",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8fdb8dbef84ce2235fb36d529ed7b29d784ce570"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "b58ca75be29256fa",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d998a2298e24d73f3ebda67aeca92b994f0f8228"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fda338359b5d1126af3ddc05d36f3a9198dee39985d716374435e4b70f23488e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "2880eff53e69b36d",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "36caa38a926c1179",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "383e238b140fc6b81752186616215e37c1af9a1a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fa2d7739bca820e",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/entry_points.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8df90c833603b6a5950f45ea355486a3b24e43d0"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fdde98bbaba269998d7b40b2768c22ac4f429a0ef350bda0d3cb50a684b742f7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0754a1e309a89d0b",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/licenses/LICENSE",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "097cca9910ea400331f4eed7d585982b04223e36"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "36972552dc62dace",
+   "type": "file",
+   "name": "/anyio-4.16.0.dist-info/top_level.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c9c83a8593e3f7592eda260352fe06b835778816"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "420952322597f3fe5da685401081dd118cefa8531d4985a60a3ead630d884e44"
+    }
+   ]
+  },
+  {
+   "bom-ref": "9ba7f4589a17c8a5",
+   "type": "file",
+   "name": "/anyio/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3d337fe5bca7bbb257b12b8735e6981e8e243d06"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "39fae86118c8530fc9163d19c21d4901a6a331083856ab6802dd17a0e1c34701"
+    }
+   ]
+  },
+  {
+   "bom-ref": "11213630a7efcd0a",
+   "type": "file",
+   "name": "/anyio/_backends/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c95b9d8e056ed2a2",
+   "type": "file",
+   "name": "/anyio/_backends/_asyncio.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ac1a680b3d966630ec4702b4490928833d56eb04"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b8a895e8b5f53777ab174c8ec6faec328fd56a278b7ce78cee2fdf27727a9bb7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d1c88787ffdab870",
+   "type": "file",
+   "name": "/anyio/_backends/_trio.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f9edafbfc1fe58657aa7b58c59374fb83c9c26f8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ed8535afe6a425301a7e2e1e99e431dea5064108fafd9d989e7c9d9d2b4f0e1f"
+    }
+   ]
+  },
+  {
+   "bom-ref": "cb8efa9d4beba7ab",
+   "type": "file",
+   "name": "/anyio/_core/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "bf10e3e3bea216f7",
+   "type": "file",
+   "name": "/anyio/_core/_asyncio_selector_thread.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "6212c4d055e0367de2c897a8546244c520aad008"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d8f77114cddcb34d8aa7a052a696ef9914fbabb6acade4d6e45801c44b1f941a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5d68676cf9af046a",
+   "type": "file",
+   "name": "/anyio/_core/_concurrency_utils.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9a50efb90ac8c7af2789010b9aecf2c1af3245bc"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "92f45732b9c3aa041306465cf9fdbbf7e9419d933861b493a17aa19c05027d27"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0a8289f30da9c847",
+   "type": "file",
+   "name": "/anyio/_core/_contextmanagers.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "759c9a2beb908dd0a466c53c9581af16a57eee1b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6089c109a6e211e4be51a3ff25dc5ad426850bbd444cf5bc1d94c720cf11b1cf"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f028d5e8701a39ee",
+   "type": "file",
+   "name": "/anyio/_core/_eventloop.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "30bec5bf1ae6081a28f77226b10828cb8ef67307"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b3c11dc612313000717fed560dd16697101de1e795517314e1c090bb2d48165f"
+    }
+   ]
+  },
+  {
+   "bom-ref": "105b58eee6ec2d34",
+   "type": "file",
+   "name": "/anyio/_core/_exceptions.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0488a423372f696bd3ef5b10dfc4f27fb8657fee"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0786612e40504f8b48eaf4a1bf8f8626e8b8f76209b282034f0d454091249802"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0b50056dce9e9782",
+   "type": "file",
+   "name": "/anyio/_core/_fileio.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "437e906c941efc84c08ff021c5a5a553e3c04fea"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1df4f9221a3e3ad5e47f16ebfb3804e842a09933de8ff041d9e06858e7f30401"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a76d0fc05e8f4216",
+   "type": "file",
+   "name": "/anyio/_core/_futures.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "484efbeed56457a169f5bb0994df8ac368cef7a8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "610ab9ba19c29ca40c403eb6b4e2dfcc49bb7545d8dc6428ac9747ea085f8084"
+    }
+   ]
+  },
+  {
+   "bom-ref": "afd3917e6460afd2",
+   "type": "file",
+   "name": "/anyio/_core/_resources.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b47ea9bdd781dddf82bc0ec023b0d55b7f769705"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2dde5db827bd37080f7c8ec420e87708c201610eebaba65011aec2152d2ef447"
+    }
+   ]
+  },
+  {
+   "bom-ref": "63424d209179868d",
+   "type": "file",
+   "name": "/anyio/_core/_signals.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ce8a347feb1346d655ee2ab15c9736cb4f855605"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9a34c107685328d3d1954d088678a379079da563861110e23234a5250b05aee8"
+    }
+   ]
+  },
+  {
+   "bom-ref": "666d30104f925dbf",
+   "type": "file",
+   "name": "/anyio/_core/_sockets.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "907a797ee2e2d4e76d89fac733975d4e50496af1"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2553705a54d05b793693a3401d62639c0adaedc4aa2489ec6d76baea7b495d50"
+    }
+   ]
+  },
+  {
+   "bom-ref": "de43f57b2625e2d3",
+   "type": "file",
+   "name": "/anyio/_core/_streams.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f33c89e3babfa60cabd109ca5890899d0e31cdec"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "15ccc5c08803a6790ad1b3835895cca6c50961dbc00f4e24694686cc953c0cad"
+    }
+   ]
+  },
+  {
+   "bom-ref": "095fa2c247a9fcc2",
+   "type": "file",
+   "name": "/anyio/_core/_subprocesses.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "6eda668f02dc86dcc3a66345fa3303281f78cf6e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4cc06e18d20bcfee3bc39b7dbdac89d46a42a434fa2f1b0ca212431427b02117"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8d1ef40f7c2370b8",
+   "type": "file",
+   "name": "/anyio/_core/_synchronization.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ee8daea73df66f176f63a40768da69c7912f1e51"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "814b478ed64c7ff4c13f23767e5f3b3977e676b31f6b1f0ae31ab36b06c9fb4e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "99114e10d7902d99",
+   "type": "file",
+   "name": "/anyio/_core/_tasks.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "21a6c1b490939789f7918e3075f883bde6032b6e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "27676133f26adc6aec7e0fde9cd5a9473d92c5f335e6e2edfa911fbe842adee0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5d0b19c0aac27ea3",
+   "type": "file",
+   "name": "/anyio/_core/_tempfile.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "59e0fa5dbed41c18c6ae909155d7b1a889c4051b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "58462dc060a8900255006fa2972731830ea75d51c9a431edf6f4143c3cd1a9ee"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0edb702ecdd4042c",
+   "type": "file",
+   "name": "/anyio/_core/_testing.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e2dfdd742d9f1f8021dbd0603a142ccbada397c8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "651b9c2e1e64aa188558024c31b77cc99eae22fcf4aeadd6c0bef695da2cc405"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c6157d5c596c01fe",
+   "type": "file",
+   "name": "/anyio/_core/_typedattr.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a584f08d16863885caf77cd0a6c9ff1f146581a6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a14072d8d186d3ca8c4e2dc6aef3e0dcda80e0743b53f37a589d358ccc88d603"
+    }
+   ]
+  },
+  {
+   "bom-ref": "adc1ec733df0702f",
+   "type": "file",
+   "name": "/anyio/_lazyimport.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5970d59b71da98987cc327a83fa66564c2336f43"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3bda498fc4ab3abd3bbe6e1b01ea22603388e9a65997cb90db9e2165f1c95189"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5298edf5ef235856",
+   "type": "file",
+   "name": "/anyio/abc/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "bfecfee377864b7306de41681516d471fc94b8e3"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5c856f088d9cea8c9a39ca977bde24dabcd4e7fb3bf99367971193937e07e13d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d6f48b7d5e4a3419",
+   "type": "file",
+   "name": "/anyio/abc/_eventloop.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "99bd42f25b75f833e99d12da40bf1bd12dba4b7a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7081869cd4ff9838218f790529635be60ea69489afa713b32c0194e26539e97b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "47f25e7891b6531a",
+   "type": "file",
+   "name": "/anyio/abc/_resources.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "55220c074404b9f2dbbd85ef8bdb365872d3d211"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "86b6f42d75201d2a778bc1ba5bc249721773297820d66d13f8beee7579afdb2d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6c989d6bc595da5e",
+   "type": "file",
+   "name": "/anyio/abc/_sockets.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e66d92be1a3bf7537f2d754e151f4ef83a8b7b4a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8d05a73d7ee20c80f2bf2bd591bb858637b3c38a08d96820cdb5ba565dbe7aab"
+    }
+   ]
+  },
+  {
+   "bom-ref": "823a1887d87ba749",
+   "type": "file",
+   "name": "/anyio/abc/_streams.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "879275bd31ef88c8e1b8bb77a54860b2b40412c8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "20c78e3cfbad15745bc9e02eb715751c97bb154419629daa2ab249a4fd430afd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d1ec43a78b75715a",
+   "type": "file",
+   "name": "/anyio/abc/_subprocesses.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "47521b802e8b987c24c8e388d168c7b532678d5e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "083a94d69d07b814b4a57533056fe16df86285325133aee7fffeea666a0f53ce"
+    }
+   ]
+  },
+  {
+   "bom-ref": "64344f01635fa42d",
+   "type": "file",
+   "name": "/anyio/abc/_tasks.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "764435c751e804f819c4429e83c77857626ab76e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1c13e94fbd9a3b2d1bc0c0310422a69d7b11df6f30098463626de2695c367d0a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "71661f10241bc2ce",
+   "type": "file",
+   "name": "/anyio/abc/_testing.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "32138a5349b62649322e5e374dc8c3bdefe08593"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "03d63c4400a520f9f503468d1c137c628691cbf30a3a96c51846d31c05e007a5"
+    }
+   ]
+  },
+  {
+   "bom-ref": "606c56f8ad10e12d",
+   "type": "file",
+   "name": "/anyio/from_thread.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5896c3ac8e7c3737a46aca55ca26b8b49d01e297"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7e13bb147e59d5604c8667be31266a0a70261835592bbb5b1eff82b7573657d4"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c5b992a861a368ee",
+   "type": "file",
+   "name": "/anyio/functools.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c6316ea2297ac131c997b7ba57ca96f8ca289176"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4f8252f085eafb1d52d0b6e8da8c05f25f5fcdad8aca93b5e3b40b7b2cf8723b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "9b83bc3687c6f3ae",
+   "type": "file",
+   "name": "/anyio/itertools.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "418239afb5e42bc3f14e1a2ef3c6a2f18522b93a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "902bde51444e81ed472d45f9aedddbe4193ccc60014a53802ddb5027357deec7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fec53a19487f879c",
+   "type": "file",
+   "name": "/anyio/lowlevel.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "4d6c59f02d12002bd27f8a7c82f2dfe56a13f81c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4325a4bdf7ad6c21f498792abf5cb11b039a899edfcb18696641d63973d5e495"
+    }
+   ]
+  },
+  {
+   "bom-ref": "31740ee61f7bfbb1",
+   "type": "file",
+   "name": "/anyio/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "da0f28398163d2f7",
+   "type": "file",
+   "name": "/anyio/pytest_plugin.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c32d6c327803f3d08da97313225db8edca2d8226"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "05dc0e6e7e581a5730a88087b4e79e1a26320a5c0134620e779c8c5485fa6727"
+    }
+   ]
+  },
+  {
+   "bom-ref": "be3a179b7f900ddd",
+   "type": "file",
+   "name": "/anyio/streams/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d55bc1544295a976",
+   "type": "file",
+   "name": "/anyio/streams/buffered.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2a77916c9e5351439b9ae5ff488d8a31d83d3e15"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "062fefe4513be32c1495f9f0196ab60757f7e1faf608289a217bb53333a506cd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7e04c14680c0706f",
+   "type": "file",
+   "name": "/anyio/streams/file.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ba4722b7541067205575a92f37b595414f765fa4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "442479d2c973be44619789026be38bec3737400094e76bff66f7bf90f50a42db"
+    }
+   ]
+  },
+  {
+   "bom-ref": "31e6abf347a2c65a",
+   "type": "file",
+   "name": "/anyio/streams/memory.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "681d91a6dec5938c2cf8a629cf2b1b9ad3e4d2dd"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "72bcc3866f77129cf895810b7ee79b408b919f4af5c66da5ece270b4af8efdf4"
+    }
+   ]
+  },
+  {
+   "bom-ref": "bcfb587123567d7f",
+   "type": "file",
+   "name": "/anyio/streams/stapled.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "64b9e141e4d92a1bd200f323862371f7cbc9b658"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "509d9182dd0d526335568bd134ea19a2273deb495c6c38dbdef85f660ddbfd9d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5083ebff8f2af036",
+   "type": "file",
+   "name": "/anyio/streams/text.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f685f2fa588517ddfd7a12c0d7bcb12d33b13df2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "021d4cb4223fea915982eac91d98fde6c130c1c20e7d14117253110f64674671"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fab00047ed027a79",
+   "type": "file",
+   "name": "/anyio/streams/tls.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ee00c6937299190a61a999a286f1a60abbd6d88d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5ede06cc427d23a5de7e86a16a63ef8e5414fb1d76ec0c4ba12f890f77e189d8"
+    }
+   ]
+  },
+  {
+   "bom-ref": "09381242a0f24c4d",
+   "type": "file",
+   "name": "/anyio/to_interpreter.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "46398b4475483883dd74e70c199140473d472e67"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0139e84fa91e8bdc0399066d5d30374ac63808aed72abf136b8ff1e62ea96d3c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "52cc64b36184b069",
+   "type": "file",
+   "name": "/anyio/to_process.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d1216e8e969e0192c194bc83c88d5d80bcbd5c6e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a7a9fc8f49eb789525d4312447ff4f2fa291a0ab4da85c4e4539fca9906f9fde"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ebffc2b597d75551",
+   "type": "file",
+   "name": "/anyio/to_thread.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "bb8d32f64b69649cd61bde498982aa2469df48cf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f0c3d5aeb42af2db46bd5db571277af2b32da396e1c49d3e8bd0aea576a0e46b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a21b4ffd2e0df723",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ef7654e9914b7d3c",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "7a7324febd30b11ec1b268bca06ceca77f1f62f5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8d341020495471d4",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "680ebf21963b284823e9d27d3370a341aa82f3cf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fbcdea6ad41d5b47929700292094404e208ffc707b7f59d318e9a1cdcfb0c0d0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8e1ae44e39d2bd6a",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "cdbad23431da5857",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "383e238b140fc6b81752186616215e37c1af9a1a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+    }
+   ]
+  },
+  {
+   "bom-ref": "9be0b9c9d343864e",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/licenses/LICENSE",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3b4d48f29780c79b4484b1b3979544766b626fdb"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a4b53e92a54c7edb",
+   "type": "file",
+   "name": "/certifi-2026.11.20.dist-info/top_level.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "bc5ea804a025dffde14fbf3746e34487196073d7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "28cbb8bd409fb232eb90f6d235d81d7a44bea552730402453bffe723c345ebe5"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c3ba73baca307e3e",
+   "type": "file",
+   "name": "/certifi/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8eae3132528fb06c53e59bc731d9391a5accbead"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fa4be7dc3e98e7cb80a2210b696a489f50757eadfdd0a02e7a74342a30879353"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5161d4e8ec39cd89",
+   "type": "file",
+   "name": "/certifi/__main__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f09c4ba5e7ee37ddebe914def9d97152cb5eb856"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c410688fdd394d45812d118034e71fee88ba7beddd30fe1c1281bd3b232cd758"
+    }
+   ]
+  },
+  {
+   "bom-ref": "3df6fcb87ed34341",
+   "type": "file",
+   "name": "/certifi/cacert.pem",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "060e87d4cad61df291b522ac74710200e8e730a4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c6364d0a2549893f",
+   "type": "file",
+   "name": "/certifi/core.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b7076f1997872af585dc68bec247e81884fba82b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5c55f2727746e697f7edac9e17c377d8752e0da7ecca191531b3b80403d61dad"
+    }
+   ]
+  },
+  {
+   "bom-ref": "12e8ec8c895cfc0e",
+   "type": "file",
+   "name": "/certifi/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "3c2c5044f5b19343",
+   "type": "file",
+   "name": "/certifi/tests/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "70c1b1d9faff1359",
+   "type": "file",
+   "name": "/certifi/tests/test_certify.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "29f0bb98e81e0f85d77644cc9d48a419720dcf01"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7c179d1edf37f7e912b133663735fb46c6338d5d0e5f8915d11c3bc287d227b8"
+    }
+   ]
+  },
+  {
+   "bom-ref": "05d249c2f5f23913",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "b5e5b481df73a38c",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5d41eddffefef5f6e8ff383a2537e81a38a37807"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+    }
+   ]
+  },
+  {
+   "bom-ref": "1788af35988fa87a",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5556d345972116c47ee1c6817cb683334aff0950"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3779e13c17d8e21c769ed9ee8780af123cc3f8656185f5f8d3af258ff5639b3e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "01328196656ba984",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6a1636f9a6a67e65",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0137eb3eb0d5dc0bef296fdac0f03e6cb3c3a77c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0a6c85234931e5c7443132e238d4116c64308c8a11d5a21807b782010e0a3c9d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "19cf2460b5b48600",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "538b04fc7835aa9ba3e5de009b5324007eb5a3d2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+    }
+   ]
+  },
+  {
+   "bom-ref": "040cdb67d0bb6dd3",
+   "type": "file",
+   "name": "/h11-0.16.0.dist-info/top_level.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "af3e481d6cd18c46887bf876b3d934054bc4d820"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "17b742e23977cde87c4c61c43da589acc6deba859b4b7efd1b0762f98bdd722b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "146c211f3c550ae4",
+   "type": "file",
+   "name": "/h11/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "98d39cdd06985fbea65b315feffe9e35e5b01dd9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "88ed4ace448ee36c99e9f7e0f953206f1fd9553586518d349d16045a7facde46"
+    }
+   ]
+  },
+  {
+   "bom-ref": "11065820be7549ba",
+   "type": "file",
+   "name": "/h11/_abnf.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e46b507e79dfdc824ef770f05a893cc0c8ae4417"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c9b8b1af4c6cba99e403a18503232e6ee5c5e9373595bfe117cf743600ac7cd7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "b9b2b73934efeb2f",
+   "type": "file",
+   "name": "/h11/_connection.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b3aba12b3b94c2d76e446206392cf154565b1551"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "93d61155fea4a19a9bb6d056dfac5259a26959d6706bec50554f401c4a3d0ee2"
+    }
+   ]
+  },
+  {
+   "bom-ref": "84f6fbde5604680b",
+   "type": "file",
+   "name": "/h11/_events.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d63e304d823e723a9da36c20b4d7530312ea9032"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "23deda5e86a5d56bbb7642f9e3c04034150290e21b7bec790a2a1803d201635e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "66aea23ee4eb332c",
+   "type": "file",
+   "name": "/h11/_headers.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "25b29d528482dc0c3793ee8ced6747b011f98d45"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3fb0fe9413711f074b64f2e29a6630acf1bef59923125bef25925d6408123fee"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c082b5e8a888dc8e",
+   "type": "file",
+   "name": "/h11/_readers.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "7848d44bae2d00a1608355f4a662ebeab76f882f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6b8472a4e454082dddd2afe4c4fb8120cee34c3f222ede57f754c7d05b1db8de"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8805747856d3065e",
+   "type": "file",
+   "name": "/h11/_receivebuffer.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "58c2f5cfb7b225813e1d5cda9b144ebc04c7a96a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c6bb29b1db0d81617145f41c4d7c51f11add8d15d74cad08a39710616a49d56b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "71b0b3c0882306bd",
+   "type": "file",
+   "name": "/h11/_state.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c607bb34a2e4d519c571a669321676186b4e4149"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ff92c6fc1191f0509c1507813c7f93307826ffe07e1147160a74287fff578c51"
+    }
+   ]
+  },
+  {
+   "bom-ref": "1f7e43166f31652e",
+   "type": "file",
+   "name": "/h11/_util.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a2b8ed46dc7418cedce16f69ceaa473b18696731"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2d69248d7c89685940cba2eddfdc3bdd44ad925153e68bdcbe8d13918ed162e9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6a65d23229ac1662",
+   "type": "file",
+   "name": "/h11/_version.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "199b9cbb069ffd9727de5bbe0176c97290e91377"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1954ac6cf48f0dc3ae17aa6d7c88979d52686849b7ca05db327aa5aff1a26a1c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f3da92b86dab62dc",
+   "type": "file",
+   "name": "/h11/_writers.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "27049b41201462e318cb657ab210a405bcf136c2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a052a6e8fb637877db8f844b5fb541eca0dcd60218e778171b7fc747d96d9930"
+    }
+   ]
+  },
+  {
+   "bom-ref": "91a14b500891c12f",
+   "type": "file",
+   "name": "/h11/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "66c55d6ea4b7cdb9cca10283681f3314e3b0eb79"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b28c3db284f03fd4ff80401049587b19bf3ce79874e0dc2686cd967be2518193"
+    }
+   ]
+  },
+  {
+   "bom-ref": "60c4b2ac340c5413",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6828884865f9cd19",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2981d359ae33f31d339189a9680db85785339a56"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7da2335937083761",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "dd56b26f1f4bf0c4f222085a05be319bd09b23ee"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "67cb4644d84fef1df8c5a0862c57c3380eff058a153bac7a4ba2722779982554"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0b8d66008f6c6b2b",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "82a0738895942bcb",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "07311208d4849f821e8af25a89a9985c4503fbd8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c4f3d2362f95a7d2",
+   "type": "file",
+   "name": "/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "cc8ca9a1480585587761018c62aca50f1cbb0594"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a9028eeb8fd2e751",
+   "type": "file",
+   "name": "/httpcore/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "51f12d5213d7fa24a75edebe5dcd81ed8560840d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f644ff92a0a10822544c7c30db866647f7b371d6e94585a4b03fa060dce464ff"
+    }
+   ]
+  },
+  {
+   "bom-ref": "388748fc85650883",
+   "type": "file",
+   "name": "/httpcore/_api.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1a3d35eebc762ec07c1475324252863ef60e439e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ba7666783b1c8415821823c2c244b75a8b7d7ae2ba6e0fe42b12ed193c70db5e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6928372205b7bfe8",
+   "type": "file",
+   "name": "/httpcore/_async/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b229f232e43d292ba57d309b82fed0e0ee362493"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "116765dafe2d867007cc9a6a8d4e21d9af03522180bcd896ae48a2f697e14dfd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4196220af294d21e",
+   "type": "file",
+   "name": "/httpcore/_async/connection.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "448a066ee2ddc686dafdb1cc14b4dfc212306ccf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e8e70f5ea3047dcd01537f3ffa21d4343775bca4937365154f4f57a8d6ff04e9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5391c22de10d36c4",
+   "type": "file",
+   "name": "/httpcore/_async/connection_pool.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5e37f86d5b27f549897fef88a82a146ad8ddff0c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0ce210dacd9909ff6a7f0c61ccca6b4cf2ea08bf0ec465e2285eaa447c6f5726"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0ffaa00c547a4195",
+   "type": "file",
+   "name": "/httpcore/_async/http11.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2c731e13c1da38424fbad9557547ae088bc1b297"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "faa33d6d5ecf8d2405e6fc6cdfbf9e5173881706c88cf7196cd962b97f53b41c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f866664fdc0c63b1",
+   "type": "file",
+   "name": "/httpcore/_async/http2.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2c93ee1ba220aa1692d3ffd3720ffbafd0a00656"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6b35f57dc9ad5da2308e9bad165678bddf7627cc708c639af5ac7d408bf8dfde"
+    }
+   ]
+  },
+  {
+   "bom-ref": "bbec66ac24fda71b",
+   "type": "file",
+   "name": "/httpcore/_async/http_proxy.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3136a1456678fce0a10ce6949fd737e5cbb0c2f2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "db3564ae5bfe0ecfab5866aa69796b84426201014fa36dc14f71aafec5a80575"
+    }
+   ]
+  },
+  {
+   "bom-ref": "148336880de0940c",
+   "type": "file",
+   "name": "/httpcore/_async/interfaces.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da8932befdc5050e68951c78e6d5f75cf4d1455c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8d389a58bf37a60a460bdce2bfdd197f068a34c987c2639a97368a8ae4f1013a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "389883a163429930",
+   "type": "file",
+   "name": "/httpcore/_async/socks_proxy.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ac6eedea89b4b94ec20f824a184cfebc5347e4d4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "94b2a02e58203df84596a8b438378190e5afb7d0a0841054caab27b14d6dc7a4"
+    }
+   ]
+  },
+  {
+   "bom-ref": "2850b33d11cffcc1",
+   "type": "file",
+   "name": "/httpcore/_backends/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "08446744dba30f39",
+   "type": "file",
+   "name": "/httpcore/_backends/anyio.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "81cffa237a37043dee9f9747e1c54fbb8ad8f621"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c7c3e01215d10bc6d5aac77393f609c7c63a77d4ee6f4e82b944b09db9adaa86"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7e97fceaa1107244",
+   "type": "file",
+   "name": "/httpcore/_backends/auto.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "df39f667c64290a3ba22519b2ee7f3151a1c54c2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cced77e8f2999ac6930caf87464f38780f8c520f3fdb025fe0dbe62b8df6022a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a32e811d0e60df14",
+   "type": "file",
+   "name": "/httpcore/_backends/base.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3faa652cb4036112775ff070c89b0539fbd25972"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "69286045d6673264611561deb63ba694cef77fc2b3d58380c8250fff8907b250"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8c19393f2ec775e6",
+   "type": "file",
+   "name": "/httpcore/_backends/mock.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "fee59bcf40d6bc51917172474a5a5c49d1b24d27"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7abf53e37eae49eecd2eb7e22dae31e8dbaa8398af43af770b1598096b206c7e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "e117b9a71677a8a2",
+   "type": "file",
+   "name": "/httpcore/_backends/sync.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "63837d17d3e6c826846ef4caaf82b62d116574cf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6e113877d88af549b176c76c826d847ca9d76819acd9682019853eee3994ba35"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8005eba15f760ee8",
+   "type": "file",
+   "name": "/httpcore/_backends/trio.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "64b850cda4b89ae9e6401d4fd40a55dab2d384d2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2c7bb8fccaf932cc109a64f7c84e282e07fd6ff2497de552e018c3c5e25ced1a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "882322e13473e6ff",
+   "type": "file",
+   "name": "/httpcore/_exceptions.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d1f9f5c52f088f366e049ccb4f8800eb515dcccf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "968a022a06b7fd8558bb7b3e7772fd44c3d127286c63b7e2bae1b1be4383d1cd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a29ea1022b4ff1ca",
+   "type": "file",
+   "name": "/httpcore/_models.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "7206f96e24b9ff3daed46eac3af73439d0734916"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "20ed8271771da68bd170b4dd185181e91c8165d126da1fd33a6a02738ac42a1a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ef3f37cb0a630e12",
+   "type": "file",
+   "name": "/httpcore/_ssl.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ffd7f09d286264fe8f6ce104bfd0c1b63a7a95fc"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b2baa648d53888e52f585f92ac9bdbf06fd811b1c510b39740ec1d0c80534bd7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "52eadd26e8141691",
+   "type": "file",
+   "name": "/httpcore/_sync/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c43e980b1d24e1b2425e8426aea879942b8e43c5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2410c8817b7995ad4b089d6c2d078a863285a4b9e936bf12beceb3da78b77e08"
+    }
+   ]
+  },
+  {
+   "bom-ref": "1f6ae002831ef0ca",
+   "type": "file",
+   "name": "/httpcore/_sync/connection.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "4424ca8b81314ccab4af4782c46c1560bcb983c7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f5ec4639bdcf07e329d93d7eb1c91278bdadfad27ff7e357a2657c8a19960a05"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fade441176c6f2ff",
+   "type": "file",
+   "name": "/httpcore/_sync/connection_pool.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a4fa103de61479074f51e3c33f787c950ce05b80"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6be4fc2d3b14c5ceebd16c356ad7c7483a163e34347c0f1497b4b7f85d0c8fbd"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d368d55edf9bbcfc",
+   "type": "file",
+   "name": "/httpcore/_sync/http11.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8a1ad13f707fa882ff89d94469e0915d74dc9431"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "205a1b0f531de491652462969e1d7f4377a98a452bc88f2aa34f6ff0c8892040"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8805de3e713ecd80",
+   "type": "file",
+   "name": "/httpcore/_sync/http2.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b9c5b753ec35143611909ab8872d7b45a610158d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "031538ca172aebc067e6fa9d258b625ca6148fb9ef8586f1cf7bf8ad3e319ef0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "1983b90e294cbf5f",
+   "type": "file",
+   "name": "/httpcore/_sync/http_proxy.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "7fdff2222f3e9b44e6a3554a282d2db744a5657a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fda97fe9cacab8466edb0cafbb8f7745922625d0499e3e6818a3632ce24bd99a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "212fcfbf16a21d12",
+   "type": "file",
+   "name": "/httpcore/_sync/interfaces.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ed8973a7c70133bac25e2c2a8ae995b436cff854"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b275ce378daf5031cee49049be8f03e155a4d966ade38cf63975c70eb8db97de"
+    }
+   ]
+  },
+  {
+   "bom-ref": "e0210790d6ae2ff0",
+   "type": "file",
+   "name": "/httpcore/_sync/socks_proxy.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1c317f91e1bf0ee5e6456142583b6d427bb2536b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cde8195bd4a7aa3dbff7dd831496bcfc2a6939506454be0083076e4644ad6a44"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4db4f74fe79443ed",
+   "type": "file",
+   "name": "/httpcore/_synchronization.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e1dfb6fdf9e473eeab369edf6b383e3676d6c1e8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cd28b5de6002a250679278d90649d40ba84a343413e02ea28e77b367eaf44f6b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "2213842c7615c5b2",
+   "type": "file",
+   "name": "/httpcore/_trace.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d7bb63e4c219807aa44dd304ec3be91145c32377"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "724e99a08cd84e474d0087eae4c19e2aa0570edaa3397faa7d8c266456eb19ca"
+    }
+   ]
+  },
+  {
+   "bom-ref": "49ca558cdee97055",
+   "type": "file",
+   "name": "/httpcore/_utils.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2dc96d827d0453b1e0c40d38a15ee5740cb084c8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fd12e05d8380602df9d229002d5e7d199ebc209adda1c459c4fb3d3e39b37456"
+    }
+   ]
+  },
+  {
+   "bom-ref": "be614051a7c03eab",
+   "type": "file",
+   "name": "/httpcore/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f55dc645060872f5",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7365d8a3becd5c30",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "14f9137ff0cf23a66327c666ddcac5e26b2adcaa"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "913e53018d89da3a9fd45ff4184940fc975902054997cc11768c2cb23f6da783"
+    }
+   ]
+  },
+  {
+   "bom-ref": "13d963ba63bb620d",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "75bbf5d46fd841e305d94a940feaa33ff7c50f8a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9c4c996d7ce5b7fb721a2357dc1db865d9cdbc8ca3140699e97ba182b04815b2"
+    }
+   ]
+  },
+  {
+   "bom-ref": "1b367fc554ddaf85",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "92ce20e16e0ce368",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "eaa89f1dd7f5ee22997d33237f179c5b5fcaef86"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f6854ef1864ba1c5",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/entry_points.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5716df31b201ed0e50785ac6e180ae22e7cc8b2a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "da55647509b12c0d6934c812376795f3da3dd070997b3866370b32eabc8a0d20"
+    }
+   ]
+  },
+  {
+   "bom-ref": "d51d9024a884e1db",
+   "type": "file",
+   "name": "/httpx-0.29.0.dist-info/licenses/LICENSE.md",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2f9a422e6ae22185bd3e9cdaec727ac95ab47bbb"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a2717e57bf0e817d",
+   "type": "file",
+   "name": "/httpx/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c50a2d543bedafa01845a856bdd3b9886cd91ed3"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ee97edea66c8b6e7fa76ac30847e4189dfe114069e86827719e23a7c2e110f40"
+    }
+   ]
+  },
+  {
+   "bom-ref": "cec2c1ff8a7f9280",
+   "type": "file",
+   "name": "/httpx/__version__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ccaf8d46448f6a9aaca0aa6296dc2dce7f78d918"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "80702166465f0d87546ce435fd373a7b63ecb962937e22d1d5537f021d59ebd8"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7e5fb0f619ef28c0",
+   "type": "file",
+   "name": "/httpx/_api.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "428c33f18aab47e41176149ed14d94bd8ecdc7b7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "987bf1766a3664db",
+   "type": "file",
+   "name": "/httpx/_auth.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1f525bf60bc394f666d834f5a07b17c6c3621b18"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "60f0aac5d3c7b9b60c0f5a2bc284636e284a4b1e0f65c0028567dc98841f580b"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6678cc42867ee067",
+   "type": "file",
+   "name": "/httpx/_client.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f7f4c3dfbfacd77da455800dee078f5203d98025"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f7a020f6927255ae",
+   "type": "file",
+   "name": "/httpx/_config.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "6d5e921df6c4b35c7455cc8749fdc9ddccad4d83"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67"
+    }
+   ]
+  },
+  {
+   "bom-ref": "3f4d9145f4a1f84f",
+   "type": "file",
+   "name": "/httpx/_content.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "28510cb4d483533a70139da764dd03d75b3f6773"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2c61b3ac94d1dcebcde0c6f519554d2d7917247fbaa0a97002db4ef69e70ff28"
+    }
+   ]
+  },
+  {
+   "bom-ref": "77d0e21dac60b720",
+   "type": "file",
+   "name": "/httpx/_decoders.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "556d0e46aa956b95f9ac134e38ab42337afa0cb7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a74757f08d0d1077b1b37506a784ac66eb62321b17aeb5a5ebe1a7a956f488a3"
+    }
+   ]
+  },
+  {
+   "bom-ref": "6ebe157b4c342a13",
+   "type": "file",
+   "name": "/httpx/_exceptions.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b23e6756c7d5671431244c10f6545f55798454c1"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7a517c8cf8b0e7ca",
+   "type": "file",
+   "name": "/httpx/_main.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f1e376e6e69a9013fe57cced3181ff8b9bc1a95a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0a0f4631a6e24d3fecc1a0df5202118ad4b0c4b44c4b05033a6ecb7521aa940e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "b217ca7f042a6bef",
+   "type": "file",
+   "name": "/httpx/_models.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2057eaa8526f1941a5fe6f225490002c92a2b99b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "af118b075a5bcece608acbc989b221703935cbea128a4a98ca21a23ff3e860ac"
+    }
+   ]
+  },
+  {
+   "bom-ref": "e2dafd919d4cbf65",
+   "type": "file",
+   "name": "/httpx/_multipart.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "1da42ec9990dcf90b1209d3b3bdb919fa0351fcd"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "28e1c465997aa28860f663da2b2caedf8e6aab5ac92e0df94d41b7600cd70776"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a15e20b62e506426",
+   "type": "file",
+   "name": "/httpx/_status_codes.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ebf323dfe0719b88794cde2bdc70e2586e874e6d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0d89fedae7c180c797cb9b3cc77fd307bc2302e00031ec136a43eb9b9ad712c7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "37762b60aca6a2c5",
+   "type": "file",
+   "name": "/httpx/_transports/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c786ce4e1bc5b1b35fcf9e57b71518241fb9f3ee"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "19b52805200ea7bcfe97ef63e5884c851dc3308727e8554b863d3bd8edcd9e7a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "27f335d4b6cb90f6",
+   "type": "file",
+   "name": "/httpx/_transports/asgi.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "2f92761e50ff6888bb37e9e477b66c6d79a014c1"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1d17e20d830fb78c101f6805807660e1cfa2dec6e5a3a6cbe464ea7044fec73f"
+    }
+   ]
+  },
+  {
+   "bom-ref": "51674d4995912dc9",
+   "type": "file",
+   "name": "/httpx/_transports/base.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5bef1d723951a51c09bcb4ad81445fcae0d5715b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9194bf54c6d58987c5e7bd29a205022756ee973fb26df2f9d4faacf7292d79b5"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f50a26a430d85502",
+   "type": "file",
+   "name": "/httpx/_transports/default.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "07ec7401e1c78cd838ea34853e013d6d945f8936"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8e84824b7abad720",
+   "type": "file",
+   "name": "/httpx/_transports/mock.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "756bb63ba09e596ecdebdc4b60932f3e464d4806"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3d3a34779ebb4484d7c46ae48ba90deffebbc300317f088c0dcb972626428c4a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8583838b1aa51fe1",
+   "type": "file",
+   "name": "/httpx/_transports/wsgi.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "fe048ef6ab57db5e03af35f83bbd9b3b509957ae"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "35c3d7dd76a9fc4c0215958efce692c9036e227098c7540c35b3bc1807a2ea36"
+    }
+   ]
+  },
+  {
+   "bom-ref": "c859cd7d3efec583",
+   "type": "file",
+   "name": "/httpx/_types.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "596dd71226145d35ff33e11ff72467c549fe6fd4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "272878d4642aec039ebfc20e58a0c083bcc26ef1c07ee7e65b983f3e24ed12b6"
+    }
+   ]
+  },
+  {
+   "bom-ref": "64d0d70f15b4d9c4",
+   "type": "file",
+   "name": "/httpx/_urlparse.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "73b23952cd94f85b5183f00b50349d54ee880dee"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6"
+    }
+   ]
+  },
+  {
+   "bom-ref": "adc7cad6fe3cf313",
+   "type": "file",
+   "name": "/httpx/_urls.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3217f59038ab96499eac9f2cccdb2695dda3ac46"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a9ef05964015f9499a66e55cd0c4e1e0ae7a51f93cd9a1fe9e007d793edb7981"
+    }
+   ]
+  },
+  {
+   "bom-ref": "dc6999bbfeba48e7",
+   "type": "file",
+   "name": "/httpx/_utils.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "49bc1e11bfc56c18f49d86d0f5f78f9efe929b07"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fd355ea802afc4990a1ddcfb74579be2cd0b66a41781e1645d281f88704aff5a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "0ab7dda60277abe2",
+   "type": "file",
+   "name": "/httpx/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "00ac6898c4639035",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "09e0feaeaa153dc7",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "cd0965c1ff9b21a0ac133fbc0f92d604865cff3a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d139d2b2726f277fe22152598eb8ff622e31d723a5afe021308d50e6cbb62647"
+    }
+   ]
+  },
+  {
+   "bom-ref": "5a15960370a330fa",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "bd850578e323372bdaf93895ff6ce0c584b025d8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ab340dfb61e7c54aebba8b140b5bec80fea2177e92be56885b5ab5be050797e6"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ce974ce680f86df5",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ec7413634155cec5",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "cc8ed8a750140f731d559e8b84f9eb7c1ba4f3c2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832"
+    }
+   ]
+  },
+  {
+   "bom-ref": "447a549a0ec0d956",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/entry_points.txt",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d2a7b793854ccc861514c33564a0153728d892b5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ec7de718e1daa778e72c4e5eeeaed8c2bf55abc6b107b5888f9f82ff8376be1c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "877630f613b26729",
+   "type": "file",
+   "name": "/idna-3.21.dist-info/licenses/LICENSE.md",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "95117033b352ad106d7100c3734afd7586b489ab"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    }
+   ]
+  },
+  {
+   "bom-ref": "a27fb21dec51533e",
+   "type": "file",
+   "name": "/idna/__init__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "164b53c9d0c51fab912582f76b5f2e67163396c8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8514c3ed53136a3596ebdf512fa487bbdd7da5a99adcaed82e0363d2c306d3af"
+    }
+   ]
+  },
+  {
+   "bom-ref": "76afc18638593d2c",
+   "type": "file",
+   "name": "/idna/__main__.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "91287d450b5421014c35251b5f5fdf901585a27b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c"
+    }
+   ]
+  },
+  {
+   "bom-ref": "21e5324abdbdd7f1",
+   "type": "file",
+   "name": "/idna/cli.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3e97ee9d75e5dc7d39d51985908f2ab73980996c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2e01972a25e67afdfba5d824013c01e808893916539c0db33f72f37c42b8896a"
+    }
+   ]
+  },
+  {
+   "bom-ref": "7053ac65f75331e8",
+   "type": "file",
+   "name": "/idna/codec.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "4b35481daee057a3601ed59f5836cda568fbdc59"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "03607033fd23643796270ba4ce0b16fed225a704debdb278ac33185bdc191e4d"
+    }
+   ]
+  },
+  {
+   "bom-ref": "23713220848c6eca",
+   "type": "file",
+   "name": "/idna/compat.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3c427a8ee7aaef9131618bbb6ae3eef6afb5e31f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4ff7995ce52dd1be5381ae7a70fc9b42ef420982b41532b599d88f6fdea76bc0"
+    }
+   ]
+  },
+  {
+   "bom-ref": "8a246effa131d221",
+   "type": "file",
+   "name": "/idna/core.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "848622933f289bbd639f0423446973eaffd4ec9a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "57ccaff0be0f12f01919385dd00b3c341660e7f774ed21624833fde67024394e"
+    }
+   ]
+  },
+  {
+   "bom-ref": "e5ee686eccfbd4df",
+   "type": "file",
+   "name": "/idna/idnadata.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a3d1933c7a9bf3f7de2ad84b64096c1c8f70d97b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "23a9a8c1d15de9c634d0bf213d779810f485083fe1b0f7e09044ad04a69cc7eb"
+    }
+   ]
+  },
+  {
+   "bom-ref": "74e13f7877d1aaab",
+   "type": "file",
+   "name": "/idna/intranges.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8949eb9d23c8908c29b706c30ad7311d418171c8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "838f6c70b4a4a89b4084b98e3836bb8551eb8928e66fad2d893b04a287097412"
+    }
+   ]
+  },
+  {
+   "bom-ref": "ba08b663696d3bf7",
+   "type": "file",
+   "name": "/idna/package_data.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3c3a3bb2741ed13d4021dca56a123f74ceb365e6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f7c0f09f5748c273aeb4314e85ba0f8f1d39e09b8a45e8dfbe26fbf16d00bc19"
+    }
+   ]
+  },
+  {
+   "bom-ref": "f90ad4be7957621c",
+   "type": "file",
+   "name": "/idna/py.typed",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "3c2c61bdf170c643",
+   "type": "file",
+   "name": "/idna/uts46data.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a701c240f0e9e7d89593fb4d448944cc3497f698"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "770e849bfa156c71828a89440a57fe9aea70735f103ae4616ee4f682e13d6c00"
+    }
+   ]
+  },
+  {
+   "bom-ref": "85cd99954711809b",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/INSTALLER",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad5dd33dfa81a91517182f453879cc056a9f1230"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    }
+   ]
+  },
+  {
+   "bom-ref": "e61e087ca2e3f25d",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/METADATA",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "510f2798ee23c416b9c396ef607b3da53555e29a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+    }
+   ]
+  },
+  {
+   "bom-ref": "007d55528a124b1f",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/RECORD",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ced1ff3e1c58d73df6bb0386f0dc5f7a6233e9d1"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1"
+    }
+   ]
+  },
+  {
+   "bom-ref": "29593446c024fb4c",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/REQUESTED",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  },
+  {
+   "bom-ref": "b48cfeccb3d0b589",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/WHEEL",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "918c96cf4b87d846161401284f9bf811c56b5fcf"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+    }
+   ]
+  },
+  {
+   "bom-ref": "bfe78a1f2cd5e9f1",
+   "type": "file",
+   "name": "/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c6e195f9aa30cc9b675d1612ca4fb7f74111bd35"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    }
+   ]
+  },
+  {
+   "bom-ref": "4781bf731ade5b70",
+   "type": "file",
+   "name": "/typing_extensions.py",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d9471c3ab5cdc32cc228741cce66452532ecb087"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4040ca1a1ecbee00d1385c12a93084d1c5bd46f0b774f07e5ae7e91c4f55e696"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:pypi/anyio@4.16.0?package-id=2e166820ce21d82e",
+   "dependsOn": [
+    "pkg:pypi/idna@3.21?package-id=230822033346f833",
+    "pkg:pypi/typing-extensions@4.16.0?package-id=5a8a5ea3818faa33"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/httpcore@1.0.9?package-id=fba0b070c1562d19",
+   "dependsOn": [
+    "pkg:pypi/anyio@4.16.0?package-id=2e166820ce21d82e",
+    "pkg:pypi/certifi@2026.11.20?package-id=767312b4221d3fd4",
+    "pkg:pypi/h11@0.16.0?package-id=bc7b045edcb8c5c5"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/httpx@0.29.0?package-id=64ec776b4abc0a6c",
+   "dependsOn": [
+    "pkg:pypi/anyio@4.16.0?package-id=2e166820ce21d82e",
+    "pkg:pypi/certifi@2026.11.20?package-id=767312b4221d3fd4",
+    "pkg:pypi/httpcore@1.0.9?package-id=fba0b070c1562d19",
+    "pkg:pypi/idna@3.21?package-id=230822033346f833"
+   ]
+  }
+ ]
+}
